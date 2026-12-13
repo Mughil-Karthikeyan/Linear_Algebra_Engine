@@ -52,21 +52,27 @@ Initializing new matrices based on general properties like:
 
 ## Project structure
 /include
--- matrix.hpp (contains the matrix class and its declaration of methods)
+/matrix.hpp (contains the matrix class and its declaration of methods)
 
 /source
--- matrix.cpp (contains the definition of the matrix class and its methods)
+/matrix.cpp (contains the definition of the matrix class and its methods)
 
 /main
---main.cpp (contains the main function and example usage where user can experiment with the library and understand its usage)
+/main.cpp (contains the main function and example usage where user can experiment with the library and understand its usage)
 
 /tests
--- test_arithmetic.cpp (contains the test cases for arithmetic operations)
--- test_classifications.cpp (contains the test cases for classifying matrices)
--- test_elimination.cpp (contains the test cases for elimination operations)
--- test_manipulations.cpp (contains the test cases for manipulating matrices)
--- test_spaces.cpp (contains the test cases for row, column, and null space of matrices)
--- test_validation.cpp (contains the test cases for validating matrix operations like edge cases and invalid inputs exception handling etc.)
+
+/test_arithmetic.cpp (contains the test cases for arithmetic operations)
+
+/test_classifications.cpp (contains the test cases for classifying matrices)
+
+/test_elimination.cpp (contains the test cases for elimination operations)
+
+/test_manipulations.cpp (contains the test cases for manipulating matrices)
+
+/test_spaces.cpp (contains the test cases for row, column, and null space of matrices)
+
+/test_validation.cpp (contains the test cases for validating matrix operations like edge cases and invalid inputs exception handling etc.)
 
 ## Requirements
 C++11 or later
